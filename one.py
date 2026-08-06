@@ -6,7 +6,7 @@ for i in new_n:
         sum1+=sum1+temp
         print(sum1)
 if sum1==1:
-    print(True)
+    print(TRUE)
 else:
     n=sum1
     for i in new_n:
